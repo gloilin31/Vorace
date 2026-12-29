@@ -1,7 +1,7 @@
 {
  "name": "Vorace",
  "short_name": "Vorace",
- "description": "Mange ou sois mangé.",
+ "description": "Un jeu de Gloilin. Mange ou sois mangé.",
  "lang": "fr",
  "id": "./",
  "start_url": "./",

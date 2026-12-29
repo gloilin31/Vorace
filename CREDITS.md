@@ -1,6 +1,6 @@
 # Vorace
 
-Jeu personnel et gratuit. Mange ou sois mangé.
+Un jeu de Gloilin, personnel et gratuit. Mange ou sois mangé.
 
 ## Sons
 
