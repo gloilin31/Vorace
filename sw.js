@@ -1,5 +1,5 @@
 // Vorace hors ligne : tout est gardé sur le téléphone. Une nouvelle version se télécharge en fond et sert au prochain démarrage.
-const V='vorace-v56',T=8117077,F=['manifest.json','icone-192.png','icone-512.png','icone-masque-512.png','icone-180.png'];
+const V='vorace-v57',T=8124267,F=['manifest.json','icone-192.png','icone-512.png','icone-masque-512.png','icone-180.png'];
 const dire=k=>self.clients.matchAll({includeUncontrolled:true}).then(L=>L.forEach(c=>c.postMessage({maj:k}))).catch(()=>{});
 // ?version dans l'adresse : on est sûr de recevoir les nouveaux fichiers, pas une copie gardée en route
 // le jeu lui-même : lu morceau par morceau, pour faire avancer la barre ; s'il manque un bout, on garde l'ancienne version
